@@ -5,7 +5,7 @@
 
 Name: kparts
 Version:	5.116.0
-Release:	2
+Release:	3
 Source0: http://download.kde.org/%{stable}/frameworks/%(echo %{version} |cut -d. -f1-2)/%{name}-%{version}.tar.xz
 Summary: Document centric plugin system
 URL: https://kde.org/
